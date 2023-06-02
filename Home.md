@@ -1,4 +1,4 @@
-# Welcome to the Tsungtao tensorflow-learning wiki!
+# Welcome to Tsungtao tensorflow-learning wiki!
 ## Tensorflow 指南之基础知识部分
 ### 模块/层/模型简介
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/cc24d6cd-aeb0-4c23-91e1-3ee774e4e1f6)
