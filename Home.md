@@ -55,7 +55,6 @@ new_checkpoint.restore(chkp_path)
 > super().__init__(name=name, **kwargs) 
 
 这样才能保证我们定义的Name起到作用，如下
-
 > <tf.Variable '**my_model**/flexible_dense_11/w:0' shape=(3, 3) dtype=float32, numpy=
 
 ***
