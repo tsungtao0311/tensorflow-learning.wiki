@@ -61,6 +61,7 @@ new_checkpoint.restore(chkp_path)
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/eb990c72-622e-41f1-bec0-58f3bfdaf281)
 其中tf.keras.Input()函数解释如下
 > https://www.w3cschool.cn/tensorflow_python/tensorflow_python-63xs2s6r.html
+
 shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)表示输入的数据将是32维的向量，None表示形状未知
 
 ***
