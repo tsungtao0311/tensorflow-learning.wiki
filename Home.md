@@ -27,8 +27,6 @@ tf.summary.create_file_writer()
 tf.summary.trace_on(graph=True, profiler=False)
 > 在训练时使用 tf.summary.trace_on 开启 Trace，此时 TensorFlow 会将训练时的大量信息（如计算图的结构，每个操作所耗费的时间等）记录下来。在训练完成后，使用 tf.summary.trace_export 将记录结果输出到文件。
 
-
-
 关于tf.summary部分请参考：
 > https://zhuanlan.zhihu.com/p/102776848?utm_id=0
 ***
@@ -37,3 +35,14 @@ tf.summary.trace_on(graph=True, profiler=False)
 Solution(两种)： 
 > 1. 另外打开一个Tensor flow的Console，直接运行命令“tensorboard --logdir logs/func”
 > 2. 将官网的命令修改为“%tensorboarf --logdir logs/func --port 6XXX”, 更换一个非6006的端口即可
+
+***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/a7cb1bc5-86a3-4e96-aa43-bf8e2a172c1b)
+该方法不同于之前的 
+new_model = MySequentialModule()
+new_checkpoint = tf.train.Checkpoint(model=new_model)
+new_checkpoint.restore(chkp_path)
+以上这种方法是可以继续训练新的计算图和多态输入数据的，而当前的Saved_model.load则不行，只能使用已经存在的函数，如果input了多态并不存在的数据，则会报错
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/7ad760a5-7614-49c2-bd9f-7c68f0d1d2d8)
+
+
