@@ -1,11 +1,16 @@
 # Welcome to Tsungtao tensorflow-learning wiki!
 ## Tensorflow 指南之基础知识部分
 ### 模块/层/模型简介
+
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/5a65e581-d35a-4e88-9658-eadbd129c7c6)
 该部门的中文解释还是很到位的。
 前向传播中的“一个在张量上”的张量既是整个神经网络的Input数据，第0轴是数据样本个数的维度，第1轴是数据的特征维度（说明：每个特征可能是多维度的，比如RGB颜色）
 第二句话的变量，其实就是整个网络需要被训练的Weight，在TF中是Variables。需要在训练中实时被更新的。
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/e66582e7-236b-4281-b71b-32c08209c21b)
+简单的说一下这里的"x.shape[-1]",就是取出input X的最后一维的Size，其实就是属性的Size，因为要做矩阵乘法，X@W（不是X*W），所以X的纵轴维度要和W的横轴维度Size相同，其实也就是整个网络的输入维度。
+***
+
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/cc24d6cd-aeb0-4c23-91e1-3ee774e4e1f6)
 该步骤可能会出现“localhost 拒绝访问的问题”
 Solution(两种)： 
