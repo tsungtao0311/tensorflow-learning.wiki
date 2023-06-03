@@ -65,6 +65,7 @@ new_checkpoint.restore(chkp_path)
 shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)表示输入的数据将是32维的向量，None表示形状未知
 
 ***
+### 训练循环
 
 
 
