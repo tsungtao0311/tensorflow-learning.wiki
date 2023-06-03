@@ -50,6 +50,12 @@ new_checkpoint.restore(chkp_path)
 这个异常是因为输入数据的最后一维的Size是4，但是我们训练的模型要求输入维度是3，导致形状不匹配而报错。如果是（1，3）的话，是可以的。
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/07d4f58b-f5ba-459c-bcbc-56e5f5cdbd8d)
+红色标记地方，似乎官网忽略了一个小细节，应该将Sample改为一下内容
+> super().__init__(name=name, **kwargs)
+这样才能保证我们定义的Name起到作用。
+
+***
 
 
 
