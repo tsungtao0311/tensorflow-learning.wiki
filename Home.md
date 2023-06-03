@@ -14,7 +14,9 @@
 这个参数值“my_checkpoint”其实是CKPT保存文件的分片名称，不是路径，该命令默认在执行当前路径。如果需要指定路径请参考如下：
 Windows OS：  
 > chkp_path = "C:/Users/Administrator/tensorflow-learning/ckpt_repo/test"
+
 > checkpoint = tf.train.Checkpoint(model=my_model)
+
 > checkpoint.write(chkp_path)
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/cc24d6cd-aeb0-4c23-91e1-3ee774e4e1f6)
