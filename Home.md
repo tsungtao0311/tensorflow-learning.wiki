@@ -21,6 +21,14 @@ Windows OS：
 
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/753db8d2-ccb8-44ed-8fd9-3afbec490739)
+tf.summary.create_file_writer()
+> 创建并返回一个 SummaryWriter 对象，生成的日志将储存到logdir指定的路径中。
+
+tf.summary.trace_on(graph=True, profiler=False)
+> 在训练时使用 tf.summary.trace_on 开启 Trace，此时 TensorFlow 会将训练时的大量信息（如计算图的结构，每个操作所耗费的时间等）记录下来。在训练完成后，使用 tf.summary.trace_export 将记录结果输出到文件。
+
+
+
 关于tf.summary部分请参考：
 > https://zhuanlan.zhihu.com/p/102776848?utm_id=0
 ***
