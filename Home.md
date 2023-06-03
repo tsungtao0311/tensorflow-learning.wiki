@@ -10,7 +10,13 @@
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/e66582e7-236b-4281-b71b-32c08209c21b)
 简单的说一下这里的"x.shape[-1]",就是取出input X的最后一维的Size，其实就是属性的Size，因为要做矩阵乘法，X@W（不是X*W），所以X的纵轴维度要和W的横轴维度Size相同，其实也就是整个网络的输入维度。
 ***
-
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/92358974-23b2-4624-b5b6-ca20bb355320)
+这个参数值“my_checkpoint”其实是CKPT保存文件的分片名称，不是路径，该命令默认在执行当前路径。如果需要指定路径请参考如下：
+Windows OS：  
+> chkp_path = "C:/Users/Administrator/tensorflow-learning/ckpt_repo/test"
+> checkpoint = tf.train.Checkpoint(model=my_model)
+> checkpoint.write(chkp_path)
+***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/cc24d6cd-aeb0-4c23-91e1-3ee774e4e1f6)
 该步骤可能会出现“localhost 拒绝访问的问题”
 Solution(两种)： 
