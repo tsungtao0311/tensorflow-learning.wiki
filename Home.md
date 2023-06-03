@@ -18,6 +18,11 @@ Windows OS：
 > checkpoint = tf.train.Checkpoint(model=my_model)
 
 > checkpoint.write(chkp_path)
+
+***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/753db8d2-ccb8-44ed-8fd9-3afbec490739)
+关于tf.summary部分请参考：
+> https://zhuanlan.zhihu.com/p/102776848?utm_id=0
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/cc24d6cd-aeb0-4c23-91e1-3ee774e4e1f6)
 该步骤可能会出现“localhost 拒绝访问的问题”
