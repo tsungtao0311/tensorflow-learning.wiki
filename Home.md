@@ -45,4 +45,11 @@ new_checkpoint.restore(chkp_path)
 以上这种方法是可以继续训练新的计算图和多态输入数据的，而当前的Saved_model.load则不行，只能使用已经存在的函数，如果input了多态并不存在的数据，则会报错
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/7ad760a5-7614-49c2-bd9f-7c68f0d1d2d8)
 
+***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/75ea3990-9c6c-49d4-9636-74c77b995a91)
+这个异常是因为输入数据的最后一维的Size是4，但是我们训练的模型要求输入维度是3，导致形状不匹配而报错。如果是（1，3）的话，是可以的。
+
+***
+
+
 
