@@ -66,6 +66,17 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 
 ***
 ### 训练循环
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/a453d913-3060-41b9-b5dd-d3bf6416910c)
+该代码块在Anaconda环境执行时可能会出现以下问题
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/06035850-2d0a-49db-92b2-0e6c56a547fd)
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/533f46bd-b88b-429a-b0ea-e1c002b5167c)
+解决办法如下两种：
+> * 代码开头添加： import os   
+                  os.environ["KMP_DUPLICATE_LIB_OK"]="TRUE"
+> * 在anaconda本地envs路径中找到Library/bin/ 下面的libiomp5md.dll将其改名
+
+***
+
 
 
 
