@@ -76,6 +76,11 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 > * 在anaconda本地envs路径中找到Library/bin/ 下面的libiomp5md.dll将其改名
 
 ***
+### 高级自动微分
+
+
+***
+
 
 
 
