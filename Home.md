@@ -81,6 +81,9 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/32737345-6c97-4dab-9b5a-392fe51e4160)
 
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/037b2aaf-873e-49ec-9506-95e045384f2e)
+
+
 ### 什么是范数：L0、L1、L2、....、Lp
 原文链接：  https://www.cnblogs.com/HOI-Yzy/p/17435192.html
            https://blog.csdn.net/zhaohongfei_358/article/details/122818616
