@@ -90,6 +90,9 @@ https://www.cnblogs.com/HOI-Yzy/p/17435192.html
 
 https://blog.csdn.net/zhaohongfei_358/article/details/122818616
 
+-------------------------------------------------------------------
+梯度裁剪
+https://zhuanlan.zhihu.com/p/46894386?utm_id=0
 
 ***
 
