@@ -79,6 +79,8 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 本章内容涉及梯度裁剪，裁剪又设计到范数，范数的定义和理解参见本文最下面的参考链接：
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/83a9f6dd-5f15-4f24-be57-ff0014c9c8cc)
 
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/32737345-6c97-4dab-9b5a-392fe51e4160)
+
 ### 什么是范数：L0、L1、L2、....、Lp
 原文链接：  https://www.cnblogs.com/HOI-Yzy/p/17435192.html
            https://blog.csdn.net/zhaohongfei_358/article/details/122818616
