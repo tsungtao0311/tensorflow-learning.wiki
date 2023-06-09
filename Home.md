@@ -86,7 +86,7 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 
 ### 什么是范数：L0、L1、L2、....、Lp
 原文链接：  https://www.cnblogs.com/HOI-Yzy/p/17435192.html
-           https://blog.csdn.net/zhaohongfei_358/article/details/122818616
+> > > > > >https://blog.csdn.net/zhaohongfei_358/article/details/122818616
 
 
 ***
