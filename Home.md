@@ -89,10 +89,13 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 https://www.cnblogs.com/HOI-Yzy/p/17435192.html  
 https://blog.csdn.net/zhaohongfei_358/article/details/122818616
 
--------------------------------------------------------------------
 梯度裁剪  
 https://zhuanlan.zhihu.com/p/46894386?utm_id=0  
 https://blog.csdn.net/lichaobxd/article/details/108615308
+
+看一下这个实例的输出，直观理解一下 @tf.custom_gradient 的作用  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6bc2c198-9969-4bb4-b026-463bf1e7bbf4)
+
 ***
 
 
