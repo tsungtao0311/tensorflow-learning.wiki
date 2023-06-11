@@ -94,7 +94,7 @@ https://zhuanlan.zhihu.com/p/46894386?utm_id=0
 https://blog.csdn.net/lichaobxd/article/details/108615308
 
 看一下这个实例的输出，直观理解一下 @tf.custom_gradient 的作用  
-![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6bc2c198-9969-4bb4-b026-463bf1e7bbf4)
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/789f46b6-ad2a-4e49-8671-20f85c1760b9)
 
 ***
 
