@@ -99,6 +99,13 @@ https://blog.csdn.net/lichaobxd/article/details/108615308
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b322bb91-96b0-4e26-9920-7b0be9143400)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/c234338e-43fc-4a74-9cf2-806409ccb656)  
+
+这个tf.norm()默认求的是向量的二范数
+
+***
+
+
 
 
 
