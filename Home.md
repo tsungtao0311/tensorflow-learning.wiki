@@ -101,7 +101,8 @@ https://blog.csdn.net/lichaobxd/article/details/108615308
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/c234338e-43fc-4a74-9cf2-806409ccb656)  
 
-这个tf.norm()默认求的是向量的二范数
+这个tf.norm()默认求的是向量的二范数  
+以上这套计算是简单的实现了“输入梯度正则化”，之前我们的梯度都是输出对所有网络参数的梯度计算，这里会发现首先是输出对输入的梯度计算，之后对结果进行了二范数的再计算，最后是用二范数对网络参数求梯度来更新网络参数。
 
 ***
 
