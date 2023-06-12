@@ -105,6 +105,12 @@ https://blog.csdn.net/lichaobxd/article/details/108615308
 以上这套计算是简单的实现了“输入梯度正则化”，之前我们的梯度都是输出对所有网络参数的梯度计算，这里会发现首先是输出对输入的梯度计算，之后对结果进行了二范数的再计算，最后是用二范数对网络参数求梯度来更新网络参数。
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/478ad0e0-033f-4583-8603-fe0356c830cc)
+  
+这里的张量容器就是之前计算梯度的时候，求导对象的可以是Python Dictionary，这个dictionnary就是容器
+
+***
+
 
 
 
