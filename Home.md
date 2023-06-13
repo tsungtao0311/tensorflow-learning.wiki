@@ -123,13 +123,15 @@ tf.random.truncated_normal(shape, mean, stddev, dtype=tf.float32, seed=None, nam
 * seed, 一个整数，当设置后，每次生成的随机数都一样
 * name, 操作名称（可选）  
 
-***
+
 tf.strings.to_hash_bucket_fast(input, num_buckets, name=None)  
 把每个字（词）利用tf.strings.to_hash_bucket_fast进行hashing, 编码到一个具体索引（int）上. 就是用hash值编码字或词。
 
-***
+
 tf.nn.embedding_lookup()  
-https://www.jianshu.com/p/6e61528acad9
+https://www.jianshu.com/p/6e61528acad9  
+
+以上事例，用Normal手动构建一个字典表，之后简单用hash来索引每个字/词在表中的位置，之后用表值替换queary. 之后bigram也是类似操作，之后将两个embedding结合。
 
 ***
 
