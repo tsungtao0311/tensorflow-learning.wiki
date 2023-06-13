@@ -134,6 +134,10 @@ https://www.jianshu.com/p/6e61528acad9
 以上事例，用Normal手动构建一个字典表，之后简单用hash来索引每个字/词在表中的位置，之后用表值替换queary. 之后bigram也是类似操作，之后将两个embedding结合。
 
 ***
+tf.Example  
+https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn  
+
+***
 
 
 
