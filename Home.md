@@ -110,6 +110,10 @@ https://blog.csdn.net/lichaobxd/article/details/108615308
 这里的张量容器就是之前计算梯度的时候，求导对象的可以是Python Dictionary，这个dictionnary就是容器
 
 ***
+### Ragged Tensor  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/55959333-fb28-4a99-9c49-7c271b1d46d7)  
+
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0cf8cb87-8839-4b32-97ec-8be136e198ed)
 
 
 
