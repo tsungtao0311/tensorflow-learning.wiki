@@ -112,8 +112,20 @@ https://blog.csdn.net/lichaobxd/article/details/108615308
 ***
 ### Ragged Tensor  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/55959333-fb28-4a99-9c49-7c271b1d46d7)  
+https://blog.csdn.net/weixin_51589360/article/details/127705154  
+tf.random.truncated_normal() 函数  
+tf.random.truncated_normal(shape, mean, stddev, dtype=tf.float32, seed=None, name=None)
+定义：截断产生正态分布的随机数，即随机数与均值的差值若大于两倍的标准差，则重新生成。  
+* shape, 生成张量的维度
+* mean, 均值
+* stddev, 标准差
+* dtype, 输出的类型
+* seed, 一个整数，当设置后，每次生成的随机数都一样
+* name, 操作名称（可选）  
 
-![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0cf8cb87-8839-4b32-97ec-8be136e198ed)
+***
+
+
 
 
 
