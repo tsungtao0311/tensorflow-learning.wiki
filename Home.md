@@ -124,6 +124,10 @@ tf.random.truncated_normal(shape, mean, stddev, dtype=tf.float32, seed=None, nam
 * name, 操作名称（可选）  
 
 ***
+tf.strings.to_hash_bucket_fast(input, num_buckets, name=None)  
+把每个字（词）利用tf.strings.to_hash_bucket_fast进行hashing, 编码到一个具体索引（int）上. 就是用hash值编码字或词。
+
+***
 
 
 
