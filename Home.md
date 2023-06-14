@@ -137,7 +137,12 @@ https://www.jianshu.com/p/6e61528acad9
 tf.Example  
 https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn  
 
+***  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/73918b34-a339-478f-90fb-eb519e4c9bf1)  
+这里的Dataset.map(tf.range)的作用是以[1，5，3，2，8]为每个新数据集的Range上限生成新的list.
+
 ***
+
 
 
 
