@@ -142,6 +142,9 @@ https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn
 这里的Dataset.map(tf.range)的作用是以[1，5，3，2，8]为每个新数据集的Range上限生成新的list.
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/d6a4d6b1-fd07-4ad1-a333-afc883a5a9ce)
+
+***
 
 
 
