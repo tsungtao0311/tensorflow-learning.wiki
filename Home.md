@@ -145,6 +145,17 @@ https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/d6a4d6b1-fd07-4ad1-a333-afc883a5a9ce)
 
 ***
+### Tensorflow Numpy API  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/acee4bf9-fb8b-4cdf-bc16-4190b2440952)  
+注意到，是从最后一个维度向前广播的，从最后一个维度对齐  
+
+***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0c0bf38e-6a5b-4314-a2b7-dbac59085a27)
+
+“Basic indexing” 例子： 因为0轴上确定了，所以整体ndim应该少一个维度，但是有在1轴上使用了tnp.newaxis添加了一个维度，多以保持总维度不变。  
+“Advanced indexing”例子： 0轴确定，ndim减少一个维度，1轴上明确悬着了（0，0，1）,把0行重复两遍留下，再加上第1行。之后的tnp.asarray([0,1,1]),明确选着了之前二维数组的第0行第0个数，第1行第1个数，和第2行第1个数值。  
+
+***
 
 
 
@@ -155,3 +166,4 @@ https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn
 
 
 
+  
