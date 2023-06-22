@@ -155,7 +155,12 @@ https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn
 “Basic indexing” 例子： 因为0轴上确定了，所以整体ndim应该少一个维度，但是有在1轴上使用了tnp.newaxis添加了一个维度，多以保持总维度不变。  
 “Advanced indexing”例子： 0轴确定，ndim减少一个维度，1轴上明确悬着了（0，0，1）,把0行重复两遍留下，再加上第1行。之后的tnp.asarray([0,1,1]),明确选着了之前二维数组的第0行第0个数，第1行第1个数，和第2行第1个数值。  
 
+***  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/ad2b3dbc-cefe-44fd-a5ef-49913271f5da)
+tnp.random.randn(1, 1000) 会产生一个二维数组， 1行1000列，1000个数值组成，那么这1000个数值中每个值出现的概率满足正态分布
+
 ***
+
 
 
 
