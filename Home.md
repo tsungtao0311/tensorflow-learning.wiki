@@ -163,6 +163,13 @@ tnp.random.randn(1, 1000) 会产生一个二维数组， 1行1000列，1000个�
 ## Keras Basic for Beginner
 ### 基本分类：对服装图像进行分类
 
+***Fashion MNIST 数据集  
+https://github.com/zalandoresearch/fashion-mnist
+
+***
+
+
+
 
 
 
