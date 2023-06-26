@@ -160,6 +160,9 @@ https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn
 tnp.random.randn(1, 1000) 会产生一个二维数组， 1行1000列，1000个数值组成，那么这1000个数值中每个值出现的概率满足正态分布
 
 ***
+## Keras Basic for Beginner
+### 基本分类：对服装图像进行分类
+
 
 
 
