@@ -179,7 +179,9 @@ https://github.com/zalandoresearch/fashion-mnist
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6457a7da-3c7b-4ab2-89fa-868b89ac9fa3)
 
 ***  
-![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/325202be-a2f7-4504-b89a-891620e69f11)
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/325202be-a2f7-4504-b89a-891620e69f11)  
+这里Embedding的输入是（batch_size, pad_sequence后的统一评论长度）  
+
   
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/38da4f80-4470-4a9f-99e1-5f726610f7aa)
   
