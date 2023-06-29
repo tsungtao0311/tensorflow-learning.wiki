@@ -179,6 +179,9 @@ https://github.com/zalandoresearch/fashion-mnist
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6457a7da-3c7b-4ab2-89fa-868b89ac9fa3)
 
 ***  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/325202be-a2f7-4504-b89a-891620e69f11)
+
+***
 
 
 
