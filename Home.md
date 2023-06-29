@@ -173,6 +173,15 @@ https://github.com/zalandoresearch/fashion-mnist
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/9e500066-7fc2-4e83-8d76-fe6b1b49f65d)
 
 ***
+### 电影评论文本分类  
+
+***  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6457a7da-3c7b-4ab2-89fa-868b89ac9fa3)
+
+***  
+
+
+
 
 
 
