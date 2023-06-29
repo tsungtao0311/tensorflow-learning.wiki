@@ -182,7 +182,8 @@ https://github.com/zalandoresearch/fashion-mnist
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/325202be-a2f7-4504-b89a-891620e69f11)
   
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/38da4f80-4470-4a9f-99e1-5f726610f7aa)
-
+  
+通过以上截图可以发现，Embedding的作用是，使原来用一个整数来表示一个单词的表示方式变为用一个指定维度的向量表示一个词，TF里用16维来表示一个词，我的例子用4来表示一个词。
 ***
 
 
