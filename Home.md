@@ -192,7 +192,15 @@ https://github.com/zalandoresearch/fashion-mnist
 ### 使用 Keras 和 Tensorflow Hub 对电影评论进行文本分类
 
 ***  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/cef2869a-b74a-4867-bc1e-e8182663dc29)
 
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/7a848f51-8ad6-4bdf-80c0-454eb70094f4)
+  
+这个问题的解决办法： 保证tensorflow-estimator 的版本号和tensorflow 一致  
+
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/44842c04-6e19-4317-b9ad-20a4bf052da2)
+
+***
 
 
 
