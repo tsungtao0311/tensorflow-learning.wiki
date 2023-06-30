@@ -210,22 +210,27 @@ https://github.com/zalandoresearch/fashion-mnist
 这里要注意的是： tensorflow-hub Embedding输入层用到的数据集来之tensorflow_datasets, 输入数据的类型有别于之前keras datasets作为fit的输入。
 
 ***
-  
+### Basic regression: Predict fuel efficiency
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+***  
 
 
   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
