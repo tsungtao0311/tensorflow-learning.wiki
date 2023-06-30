@@ -213,6 +213,11 @@ https://github.com/zalandoresearch/fashion-mnist
 ### 4 - Basic regression: Predict fuel efficiency
 
 ***  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/f574887a-ca66-49bf-a6d1-95bad5045e51)  
+dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据  
+之后把这sample出来的数据从dataset中删除（留下20%的原始数据）
+
+***
 
 
   
