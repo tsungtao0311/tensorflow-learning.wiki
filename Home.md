@@ -1,6 +1,6 @@
 # Welcome to Tsungtao tensorflow-learning wiki!
-## Tensorflow 指南之基础知识部分
-### 模块/层/模型简介
+## 一、 Tensorflow 指南之基础知识部分
+### 1 - 模块/层/模型简介
 
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/5a65e581-d35a-4e88-9658-eadbd129c7c6)
 
@@ -64,7 +64,7 @@ new_checkpoint.restore(chkp_path)
 shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)表示输入的数据将是32维的向量，None表示形状未知
 
 ***
-### 训练循环
+### 2 - 训练循环
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/a453d913-3060-41b9-b5dd-d3bf6416910c)
 该代码块在Anaconda环境执行时可能会出现以下问题
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/06035850-2d0a-49db-92b2-0e6c56a547fd)
@@ -75,7 +75,7 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 > * 在anaconda本地envs路径中找到Library/bin/ 下面的libiomp5md.dll将其改名
 
 ***
-### 高级自动微分
+### 3 - 高级自动微分
 本章内容涉及梯度裁剪，裁剪又设计到范数，范数的定义和理解参见本文最下面的参考链接：
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/83a9f6dd-5f15-4f24-be57-ff0014c9c8cc)
 
@@ -84,7 +84,7 @@ shape参数： 数据样本形状，不包含Batch大小。例如，shape=(32,)�
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/037b2aaf-873e-49ec-9506-95e045384f2e)
 
 
-### 什么是范数：L0、L1、L2、....、Lp
+### 4 - 什么是范数：L0、L1、L2、....、Lp
 原文链接：  
 https://www.cnblogs.com/HOI-Yzy/p/17435192.html  
 https://blog.csdn.net/zhaohongfei_358/article/details/122818616
@@ -110,7 +110,7 @@ https://blog.csdn.net/lichaobxd/article/details/108615308
 这里的张量容器就是之前计算梯度的时候，求导对象的可以是Python Dictionary，这个dictionnary就是容器
 
 ***
-### Ragged Tensor  
+### 5 - Ragged Tensor  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/55959333-fb28-4a99-9c49-7c271b1d46d7)  
 https://blog.csdn.net/weixin_51589360/article/details/127705154  
 tf.random.truncated_normal() 函数  
@@ -145,7 +145,7 @@ https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/d6a4d6b1-fd07-4ad1-a333-afc883a5a9ce)
 
 ***
-### Tensorflow Numpy API  
+### 6 - Tensorflow Numpy API  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/acee4bf9-fb8b-4cdf-bc16-4190b2440952)  
 注意到，是从最后一个维度向前广播的，从最后一个维度对齐  
 
@@ -160,7 +160,7 @@ https://tensorflow.google.cn/tutorials/load_data/tfrecord?hl=zh-cn
 tnp.random.randn(1, 1000) 会产生一个二维数组， 1行1000列，1000个数值组成，那么这1000个数值中每个值出现的概率满足正态分布
 
 ***
-## Keras Basic for Beginner
+## 二、 Keras Basic for Beginner
 ### 1 - 基本分类：对服装图像进行分类
 
 ***  
