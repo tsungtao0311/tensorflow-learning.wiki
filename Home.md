@@ -218,6 +218,10 @@ dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据
 之后把这sample出来的数据从dataset中删除（留下20%的原始数据）
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/965109e5-7a13-41ee-8e40-a9a24f97c690)  
+例子中的column_names似乎对原始CSV数据集少了一列（用notepad++打开数据浏览时），但是用Excel打开时我们会发现，前8个数据列是在Excel的表格的第1列，而数据的第9列独立在Excel的第二列（因此单纯在column_names加一列是不能显示数据的第9列信息的）。我们可以用notepad++打开数据文件，之后替换掉第8列和第9列数据间的分隔符，比如用我们输入的空格替换，这样我们就能获得第9列的信息了。
+
+***
 
 
   
