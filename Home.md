@@ -173,7 +173,7 @@ https://github.com/zalandoresearch/fashion-mnist
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/9e500066-7fc2-4e83-8d76-fe6b1b49f65d)
 
 ***
-### 1.电影评论文本分类  
+### 1 - 电影评论文本分类  
 
 ***  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6457a7da-3c7b-4ab2-89fa-868b89ac9fa3)
@@ -190,7 +190,7 @@ https://github.com/zalandoresearch/fashion-mnist
 但是我们要意识到的是，这个词嵌入向量是要通过Embedding 网络层，用数据训练出来的，不同的数据集会有不同的嵌入向量表示同一个词。针对特定的数据集，embedding训练出来的词嵌入向量才是在这个数据集上最合理的词表示。  
 最终达到的效果是： 让变长的评论句子统一规范化为一个定长的向量。 这就是表示句子的嵌入向量。embedding层其实就是Keras预提供的把文本的词典向量转化为特定长度的嵌入向量的标准网络层。
 ***
-### 2.使用 Keras 和 Tensorflow Hub 对电影评论进行文本分类
+### 2 - 使用 Keras 和 Tensorflow Hub 对电影评论进行文本分类
 
 ***  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/cef2869a-b74a-4867-bc1e-e8182663dc29)
@@ -210,7 +210,7 @@ https://github.com/zalandoresearch/fashion-mnist
 这里要注意的是： tensorflow-hub Embedding输入层用到的数据集来之tensorflow_datasets, 输入数据的类型有别于之前keras datasets作为fit的输入。
 
 ***
-### 3.Basic regression: Predict fuel efficiency
+### 3 - Basic regression: Predict fuel efficiency
 
 ***  
 
