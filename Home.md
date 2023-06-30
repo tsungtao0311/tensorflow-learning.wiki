@@ -206,7 +206,8 @@ https://github.com/zalandoresearch/fashion-mnist
 
 如果不能从网络在线获取模型，可以先独立下载到本地之后参考如下，解压后拷贝到程序所在目录：  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6e1cf1b1-1a4a-4d22-913c-a67c57b113eb)  
-这个Layer可以直接把不定长文本集转化为特定长度的嵌入向量集。
+这个Layer可以直接把不定长文本集转化为特定长度的嵌入向量集。  
+这里要注意的是： tensorflow-hub Embedding输入层用到的数据集来之tensorflow_datasets, 输入数据的类型有别于之前keras datasets作为fit的输入。
 
 ***
   
