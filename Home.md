@@ -202,6 +202,13 @@ https://github.com/zalandoresearch/fashion-mnist
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/44842c04-6e19-4317-b9ad-20a4bf052da2)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0865b983-4866-46e4-afc9-655dd5a2152c)
+
+如果不能从网络在线获取模型，可以先独立下载到本地之后参考如下，解压后拷贝到程序所在目录：  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6e1cf1b1-1a4a-4d22-913c-a67c57b113eb)
+
+***
+  
 
 
 
