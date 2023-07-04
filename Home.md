@@ -244,6 +244,10 @@ dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据
 ### 1 - Funtional(函数式) API
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/2a4be70b-6d11-4b20-b2dc-121875815d28)
+这步需要安装graphviz, 我的系统是Windows,到官网下载页面 https://graphviz.gitlab.io/download/  找到对应系统版本下载安装即可
+
+***
 
 
 
