@@ -241,6 +241,9 @@ dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据
 
 ***
 ## 三、 Keras Advanced
+### 1 - Funtional(函数式) API
+
+***
 
 
 
