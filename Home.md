@@ -240,6 +240,7 @@ dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据
 其中astype是Numpy的一种数据类型转换的方法。所以参数部分是float32,如果转为tf.float32会提示没定义这种类型，因为numpy不支持TF的数据类型。
 
 ***
+## 三、 Keras Advanced
 
 
 
