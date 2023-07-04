@@ -233,6 +233,15 @@ dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据
 这里的features形状是：(1000,28)的，所以features[0]只是取了第一个数据的28个feature而已。下面的features.numpy().flatten()是把(1000,28)打平，变为(28000,)的一个大向量。
 
 ***
+### 6 - Keras Tuner简介
+
+***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/014203bf-1672-4343-93c5-b335a534914e)
+其中astype是Numpy的一种数据类型转换的方法。所以参数部分是float32,如果转为tf.float32会提示没定义这种类型，因为numpy不支持TF的数据类型。
+
+***
+
+
 
 
 
