@@ -248,6 +248,12 @@ dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据
 这步需要安装graphviz, 我的系统是Windows,到官网下载页面 https://graphviz.gitlab.io/download/  找到对应系统版本下载安装即可
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/98cb9f8b-1f56-44e6-9348-07d121b92b6d)
+  
+layers.Conv2D()或layers.Conv2Dtranspose()函数第一个参数是该层的输出的图片张数（多少张滑动窗口图片），第二个参数就是滑动窗口的大小配置，例子中的3，在Conv2D的时候（encoder时候），28*28会压缩变为26*26，在Conv2DTranspose的时候，会26*26 decoder到28*28.
+
+***
+
 
 
 
