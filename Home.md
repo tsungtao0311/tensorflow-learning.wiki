@@ -250,7 +250,8 @@ dataset.sample()  以随机种子0为基础，随机Sample出来80%的数据
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/98cb9f8b-1f56-44e6-9348-07d121b92b6d)
   
-layers.Conv2D()或layers.Conv2Dtranspose()函数第一个参数是该层的输出的图片张数（多少张滑动窗口图片），第二个参数就是滑动窗口的大小配置，例子中的3，在Conv2D的时候（encoder时候），28*28会压缩变为26*26，在Conv2DTranspose的时候，会26*26 decoder到28*28.
+layers.Conv2D()或layers.Conv2Dtranspose()函数第一个参数是该层的输出的图片张数（多少张经过滑动窗口处理的图片，每张图片相当于深度网络的一个神经元节点，张数相当于每层神经元的个数），第二个参数就是滑动窗口的大小配置，例子中的3，在Conv2D的时候（encoder时候），28'*'28会压缩变为26'*'26，在Conv2DTranspose的时候，会26'*'26 decoder到28'*'28.  
+这个例子也说明了，在函数API中，我们可以把已有的Model像layer一样使用，可以在一个Model中，把另一个Model看做一个layer进行嵌套定义。
 
 ***
 
