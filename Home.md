@@ -254,6 +254,11 @@ layers.Conv2D()或layers.Conv2Dtranspose()函数第一个参数是该层的输�
 这个例子也说明了，在函数API中，我们可以把已有的Model像layer一样使用，可以在一个Model中，把另一个Model看做一个layer进行嵌套定义。
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/415dee5f-b8ea-436c-bc04-befe52a67829)  
+Sigmod, 用来将结果限定在0 ~ 1 之间，可以当作优先级，也可以理解为某种概率。
+Softmax, 是结果是一个向量形式，向量的每个维度值是一个概率。这里可以理解为，它给出了每个部门应该接受这个工单的可能性，可能性这个概率最大的那个对应部门，就应该是理论上去处理工单的被分配的部门。
+
+***
 
 
 
