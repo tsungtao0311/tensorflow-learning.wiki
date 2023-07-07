@@ -269,6 +269,11 @@ Softmax, 是结果是一个向量形式，向量的每个维度值是一个概�
 https://zhuanlan.zhihu.com/p/31852747
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0c7f3455-23c5-49e9-a9e0-346ab15f3c62)  
+这里的 keras.utils.to_categorical()  将标签转为独热编码
+
+***
+
 
 
 
