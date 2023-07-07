@@ -265,6 +265,10 @@ Softmax, 是结果是一个向量形式，向量的每个维度值是一个概�
 函数原型是这样的：   concatenate(inputs, axis=-1, **kwargs)  默认是在最后一个维度上进行合并Inputs
 
 ***
+你必须要知道CNN模型：ResNet  
+https://zhuanlan.zhihu.com/p/31852747
+
+***
 
 
 
