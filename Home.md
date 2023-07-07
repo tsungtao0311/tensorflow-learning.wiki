@@ -259,6 +259,12 @@ Sigmod, 用来将结果限定在0 ~ 1 之间，可以当作优先级，也可以
 Softmax, 是结果是一个向量形式，向量的每个维度值是一个概率。这里可以理解为，它给出了每个部门应该接受这个工单的可能性，可能性这个概率最大的那个对应部门，就应该是理论上去处理工单的被分配的部门。
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/350b50c3-83ab-476e-8234-0c335de86613)  
+我们只管看一下网络架构  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0bb06fc8-94b3-4c51-a939-1537766b2391)  
+函数原型是这样的：   concatenate(inputs, axis=-1, **kwargs)  默认是在最后一个维度上进行合并Inputs
+
+***
 
 
 
