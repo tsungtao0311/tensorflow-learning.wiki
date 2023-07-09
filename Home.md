@@ -269,6 +269,7 @@ Softmax, 是结果是一个向量形式，向量的每个维度值是一个概�
 https://zhuanlan.zhihu.com/p/31852747  
   
 batchnormalization 标准化解读  
+Batch Normalization 将神经网络每层的输入都调整到均值为 0，方差为 1 的标准正态分布，其目的是解决神经网络中梯度消失的问题  
 https://www.cnblogs.com/GumpYan/p/13557687.html
 
 ***
