@@ -266,7 +266,10 @@ Softmax, 是结果是一个向量形式，向量的每个维度值是一个概�
 
 ***
 你必须要知道CNN模型：ResNet  
-https://zhuanlan.zhihu.com/p/31852747
+https://zhuanlan.zhihu.com/p/31852747  
+  
+batchnormalization 标准化解读  
+https://www.cnblogs.com/GumpYan/p/13557687.html
 
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0c7f3455-23c5-49e9-a9e0-346ab15f3c62)  
