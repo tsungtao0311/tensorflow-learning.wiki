@@ -277,6 +277,11 @@ https://www.cnblogs.com/GumpYan/p/13557687.html
 这里的 keras.utils.to_categorical()  将标签转为独热编码
 
 ***
+### 2 - 使用内置方法进行训练和评估  
+
+***
+
+
 
 
 
@@ -303,4 +308,4 @@ https://www.cnblogs.com/GumpYan/p/13557687.html
 
 
 
-    
+  
