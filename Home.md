@@ -280,7 +280,12 @@ https://www.cnblogs.com/GumpYan/p/13557687.html
 ### 2 - 使用内置方法进行训练和评估  
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/2fe3a6bb-6550-480c-aa7e-b53f141e4898)  
+  
+这里的tf.argmax(y_pred, axis=1), y_pred是one_hot编码的，axis=0是样本数量维，axis=1是单个样本预测的one_hot.做了这个argmax后变为[样本数 * 每个样本预测的类的索引]是一个（样本数，）形状的行向量，我们要转为（样本数，1）这样的列向量而已。  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/4a03aa62-c2d8-466f-9dac-11f1d32c4e2e)
 
+***
 
 
 
