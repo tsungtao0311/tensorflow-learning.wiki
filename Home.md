@@ -288,6 +288,9 @@ self.add_weight()这里通过add_weight方法来给true_positive进行初始化�
 这个Metrics的最终输出其实就是统计一下y_pred和y_true相吻合的数据数量。
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/67deda26-f935-4e95-9b9f-a85c89d7167e)
+
+***
 
 
 
