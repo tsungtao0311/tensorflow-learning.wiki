@@ -291,6 +291,9 @@ self.add_weight()这里通过add_weight方法来给true_positive进行初始化�
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/67deda26-f935-4e95-9b9f-a85c89d7167e)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/7a4ac449-47ca-45e1-9d56-e63847ad8b87)
+
+***
 
 
 
