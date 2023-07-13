@@ -283,7 +283,9 @@ https://www.cnblogs.com/GumpYan/p/13557687.html
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/2fe3a6bb-6550-480c-aa7e-b53f141e4898)  
   
 这里的tf.argmax(y_pred, axis=1), y_pred是one_hot编码的，axis=0是样本数量维，axis=1是单个样本预测的one_hot.做了这个argmax后变为[样本数 * 每个样本预测的类的索引]是一个（样本数，）形状的行向量，我们要转为（样本数，1）这样的列向量而已。  
-![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/4a03aa62-c2d8-466f-9dac-11f1d32c4e2e)
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/4a03aa62-c2d8-466f-9dac-11f1d32c4e2e)  
+self.add_weight()这里通过add_weight方法来给true_positive进行初始化为0，这个方法可以初始化任意形状的Tensorflow, 这里初始化了一个单变量为零，这个值在之后的update_positive函数中会被实时更新，更新的方法为 assign_add, 这个方法是保证变量在网络计算中动态的可以被更新，是一个Variable可训练变量的更新方法。  
+这个Metrics的最终输出其实就是统计一下y_pred和y_true相吻合的数据数量。
 
 ***
 
