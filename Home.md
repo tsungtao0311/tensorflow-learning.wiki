@@ -297,7 +297,8 @@ self.add_weight()这里通过add_weight方法来给true_positive进行初始化�
 ### 3 - 通过子类化创建新的层和模型
 
 ***  
-![Uploading image.png…]()  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/1d32c424-1494-4a4a-9e2e-c0ca6b3dee6b)  
+
 执行一次矩阵乘法运算，X的列数，要和Layer的Dim数相同。
 
 ***
