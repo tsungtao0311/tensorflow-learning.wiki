@@ -299,7 +299,10 @@ self.add_weight()这里通过add_weight方法来给true_positive进行初始化�
 ***  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/1d32c424-1494-4a4a-9e2e-c0ca6b3dee6b)  
 
-执行一次矩阵乘法运算，X的列数，要和Layer的Dim数相同。
+执行一次矩阵乘法运算，X的列数，要和Layer的Dim数相同。  
+  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/c14f2d72-86de-49da-bc42-4da1c3fea5ac)
+
 
 ***
 
