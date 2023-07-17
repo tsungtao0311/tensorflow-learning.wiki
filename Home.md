@@ -312,7 +312,9 @@ self.add_weight()这里通过add_weight方法来给true_positive进行初始化�
 
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/c14edb3d-924d-4314-a09f-a44901b860e0)
-
+  
+Dropout 网络层的工作原理  
+https://blog.51cto.com/u_15834745/6023638
 ***
 
 
