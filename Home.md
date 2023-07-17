@@ -270,7 +270,8 @@ https://zhuanlan.zhihu.com/p/31852747
   
 batchnormalization 标准化解读  
 Batch Normalization 将神经网络每层的输入都调整到均值为 0，方差为 1 的标准正态分布，其目的是解决神经网络中梯度消失的问题  
-https://www.cnblogs.com/GumpYan/p/13557687.html
+https://www.cnblogs.com/GumpYan/p/13557687.html-  
+https://www.cnblogs.com/huwj/p/10765114.html
 
 ***
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0c7f3455-23c5-49e9-a9e0-346ab15f3c62)  
