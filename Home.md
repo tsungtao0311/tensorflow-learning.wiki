@@ -311,6 +311,9 @@ self.add_weight()这里通过add_weight方法来给true_positive进行初始化�
 做了类实例的两次累加操作，初始化为[0,0], 第一次后累加为[2，2]，再次累加后为[4,4].  因为是对同一个类实例的运算。
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/c14edb3d-924d-4314-a09f-a44901b860e0)
+
+***
 
 
 
