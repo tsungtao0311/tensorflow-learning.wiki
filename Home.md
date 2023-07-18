@@ -325,6 +325,11 @@ https://blog.csdn.net/weixin_42217488/article/details/108954885
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/ff82cf9e-7e3e-4d5b-acf0-dd28b0e250c3)
 
 ***
+原文需要注意的地方，这里重点记录一下  
+  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/f5cbbc32-406e-4b7c-862a-afccdf87caea)
+
+***
 
 
 
