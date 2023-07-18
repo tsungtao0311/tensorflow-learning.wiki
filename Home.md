@@ -330,6 +330,11 @@ https://blog.csdn.net/weixin_42217488/article/details/108954885
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/f5cbbc32-406e-4b7c-862a-afccdf87caea)
 
 ***
+标准API中的model get_config方法是返回一个字典，用于之后的from_config调用生成Model的架构  
+
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/61aa1804-3a7e-45cf-874f-b02d6d34e8fa)
+
+***
 
 
 
