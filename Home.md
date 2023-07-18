@@ -333,6 +333,9 @@ https://blog.csdn.net/weixin_42217488/article/details/108954885
 标准API中的model get_config方法是返回一个字典，用于之后的from_config调用生成Model的架构  
 
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/61aa1804-3a7e-45cf-874f-b02d6d34e8fa)
+  
+在自定义的class Model的情况下，get_config放回的就是自定义的内容  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b31627b6-5f16-4e1e-b4d6-01c84779bef6)
 
 ***
 
