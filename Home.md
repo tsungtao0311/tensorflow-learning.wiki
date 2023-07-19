@@ -350,6 +350,9 @@ funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一
   
 结构不同不能Load，即使不报错，实际也没有成功。有一部分结构相同，可以Load相同部分的Weights。结构不同，有不同的保存和恢复的方法。
 ***
+### 5 - 使用预处理层
+
+***
 
 
 
