@@ -338,6 +338,11 @@ https://blog.csdn.net/weixin_42217488/article/details/108954885
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b31627b6-5f16-4e1e-b4d6-01c84779bef6)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6c1a9dc8-192c-4532-ba9c-55dc2a5c353d)
+  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/019551dd-0a7e-4219-87d2-015d57747690)
+
+***
 
 
 
