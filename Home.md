@@ -343,6 +343,12 @@ https://blog.csdn.net/weixin_42217488/article/details/108954885
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/019551dd-0a7e-4219-87d2-015d57747690)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b26121a9-b396-43db-8e87-6586ab5cce79)
+  
+funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一个Dense(5)的层。但是layers[-1].input是它的上一层，layers[-1].output才是Dense(5)本层。  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/26282370-7460-47d9-b8c6-bd3aefbae90c)
+
+***
 
 
 
