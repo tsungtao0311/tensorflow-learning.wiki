@@ -353,6 +353,11 @@ funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一
 ### 5 - 使用预处理层
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/2738ddf8-8424-4426-b10f-157cfaccfb49)
+  
+图中如果使用了自定义 vocab映射表的话，就可以省略adapt调用。如果不采用自定义vocab参数构造的话，需要调用adapt来默认设置内部映射表。  
+
+***
 
 
 
