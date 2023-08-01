@@ -393,6 +393,16 @@ layers.CategoryEncoding(num_tokens=64, output_mode="multi_hot")  Num_token来确
 
 
 ***
+### 6 - layers.TextVectorization()的n-grams参数使用
+***  
+n-gram = 1 的时候  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/2f4393ef-4c5b-455c-bfad-c42ac33e2676)
+  
+n-gram = 2 的时候  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/f36cb172-db6c-40aa-9fd2-86d9794aad85)
+
+***
+
 
 
 
