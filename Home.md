@@ -385,6 +385,11 @@ layers.CategoryEncoding(num_tokens=64, output_mode="multi_hot")  Num_token来确
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/a0b9e80b-5bc8-425d-ad5c-06ef299979d7)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/bdaeccf3-ce6c-46bb-bf4f-5d0966a8eb93)
+  
+这里你会发现，文中先用text_vectorizer将字符串文本转换为字典索引向量，之后再把这个向量进行Embedding转换，将向量中的每个数值再Embedding为一个16大小的向量。
+
+***
 
 
 
