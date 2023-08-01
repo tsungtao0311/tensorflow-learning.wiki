@@ -362,6 +362,9 @@ funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/292b7e62-7353-4f6b-8b16-f8b0fdde7093)  
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/551d5784-f272-42e2-91c1-67d3b27e0ae2)
+
+***
 
 
 
