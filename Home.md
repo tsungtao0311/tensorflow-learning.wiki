@@ -358,6 +358,10 @@ funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一
 图中如果使用了自定义 vocab映射表的话，就可以省略adapt调用。如果不采用自定义vocab参数构造的话，需要调用adapt来默认设置内部映射表。  
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/75a264df-832b-404e-bb1d-a5f3b50fb2d9)  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/292b7e62-7353-4f6b-8b16-f8b0fdde7093)  
+
+***
 
 
 
