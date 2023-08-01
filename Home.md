@@ -376,7 +376,15 @@ funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b418928f-81e7-4f09-aa5b-6d24109bc3d5)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0809400c-68a5-4063-a11e-2e98cc9214dc)
+  
+layers.Hashing()参数中num_bins 是哈希分桶（bucket）的个数，salt是随机种子参与Hash计算的额外输入参数。  
 
+layers.CategoryEncoding(num_tokens=64, output_mode="multi_hot")  Num_token来确定每个转换后的tensor的特征长度大小（64，），后面的参数"multi_hot",因为多个不同的值都可能会Hash到一个bucket中，所以在每个Bucket向量中用不同的位来表示不同mapping过来的数值。  
+如下所示  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/a0b9e80b-5bc8-425d-ad5c-06ef299979d7)
+
+***
 
 
 
