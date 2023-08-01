@@ -400,6 +400,9 @@ n-gram = 1 的时候
   
 n-gram = 2 的时候  
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/f36cb172-db6c-40aa-9fd2-86d9794aad85)
+  
+参考文档：  
+https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/13-TextRep/TextRepresentationTF.ipynb  
 
 ***
 
