@@ -362,7 +362,9 @@ funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/292b7e62-7353-4f6b-8b16-f8b0fdde7093)  
 
 ***
-![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/551d5784-f272-42e2-91c1-67d3b27e0ae2)
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/8e904e90-5706-431a-807b-0ea38bd7ac31)m  
+  
+其中reshape((X, -1)) 该操作表示，除了第0维度，剩下所有维度总数保持不变的情况下，将剩下维度打平处理。例如 （5000，4，4，2） ->  (5000, 32)
 
 ***
 
