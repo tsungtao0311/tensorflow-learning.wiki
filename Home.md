@@ -367,8 +367,15 @@ funtional_model.layers[3] 和 funtional_model.layers[-1]都表示的是最后一
 其中reshape((X, -1)) 该操作表示，除了第0维度，剩下所有维度总数保持不变的情况下，将剩下维度打平处理。例如 （5000，4，4，2） ->  (5000, 32)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/d063a5f4-5a49-4f9d-8781-e1462a71e49e)
+  
+在Adapt第一次调用后，内置的vacab已经固定了，我们用超纲词汇作为输入的时候，就会用[1,0,0,0,0,0] 来标记所有超纲词汇。在已经调用了adapt后，如果再次调用adapt是不能改变Vocab的  
 
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/0809c00f-777f-4b32-8eed-245e833d6f74)
 
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b418928f-81e7-4f09-aa5b-6d24109bc3d5)
+
+***
 
 
 
