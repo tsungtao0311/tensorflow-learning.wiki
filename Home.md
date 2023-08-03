@@ -405,6 +405,9 @@ n-gram = 2 的时候
 https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/13-TextRep/TextRepresentationTF.ipynb  
 
 ***
+### 7 - 自定义 Model.fit 的内容  
+
+***
 
 
 
