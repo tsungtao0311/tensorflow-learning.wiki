@@ -411,6 +411,9 @@ https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/13-TextRep
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/6f11ed6e-a8e3-4f2d-b03f-27dfaf77399a)
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/7fbbf8dc-96bb-44f6-b021-dca32d0d8208)
+
+***
 
 
 
