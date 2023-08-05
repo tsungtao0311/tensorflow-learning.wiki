@@ -417,6 +417,10 @@ https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/13-TextRep
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/25c5ff99-5ed0-4ec0-bbdb-2593a4729689)
 
 ***
+Conv2D与Conv2DTranspose 关于卷积与逆卷积  
+https://blog.csdn.net/weixin_39190382/article/details/115710706  
+
+***
 
 
 
