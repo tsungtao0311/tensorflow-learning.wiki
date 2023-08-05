@@ -419,7 +419,10 @@ https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/13-TextRep
 ***
 Conv2D与Conv2DTranspose 关于卷积与逆卷积  
 https://blog.csdn.net/weixin_39190382/article/details/115710706  
-
+  
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/074f8a35-ae85-4404-ab82-db30d8ac7b53)
+  
+这里在倒数第3层上，我们已经拿到7 * 7 的128个图片。最后一层的作用是，每个7 * 7的图片我们卷成128个数据点的一个点，那么最后我们就得到了最后的128个数据点，也就是一副（128，）的图像数据。
 ***
 
 
