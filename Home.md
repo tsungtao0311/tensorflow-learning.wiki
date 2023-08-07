@@ -435,6 +435,11 @@ https://blog.csdn.net/weixin_39190382/article/details/115710706
 
 ### 8 - 从头编写训练循环
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b63ce4bb-dbb2-409f-b85f-46ca065ead9c)
+  
+这里是卷积操作，满足公式  Ho = (Hi - K + 2P)/S + 1. 这里的GlobalMaxPooling2D 是对每个（7，7，1）的图片取最大像素值，因为上一层是（None，7，7，128）,经过MaxPooling后就变为了（None，128）
+
+***
 
 
 
