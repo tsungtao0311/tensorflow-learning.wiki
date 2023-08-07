@@ -438,7 +438,7 @@ https://blog.csdn.net/weixin_39190382/article/details/115710706
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b63ce4bb-dbb2-409f-b85f-46ca065ead9c)
   
 这里是卷积操作，满足公式  Ho = (Hi - K + 2P)/S + 1. 这里的GlobalMaxPooling2D 是对每个（7，7，1）的图片取最大像素值，因为上一层是（None，7，7，128）,经过MaxPooling后就变为了（None，128）.    
-从这个模型来看，输入是（28，28，1），输出前的一层是（128），最后一层是将 128 -> 1 进行判别。 可以看出我们可以将28*28的图片进行latent_dim到128.
+从这个模型来看，输入是（28，28，1），输出前的一层是（128），最后一层是将 128 -> 1 进行判别。 可以看出我们可以将28*28的图片进行latent_dim到128. 这也是GAN生成器的输入维度。
 
 ***
 
