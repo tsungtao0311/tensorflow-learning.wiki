@@ -424,6 +424,7 @@ https://blog.csdn.net/weixin_39190382/article/details/115710706
   
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/edf0d390-1d7f-4dfd-977e-2897c4cf5794)
   
+更正，此处卷积的变化公式有问题，卷积在padding=same的时候跟Kernel大小无关，Ho = Hi/S 向上取整即可。
 (7,7) 经过第一个transpose后变为（14，14），经过第二个transpose变为（28，28），在最后一个conv2D 后，应为Stride默认是1，所以保持Size不变为（28，28）
 ***    
 ![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/85571c60-834c-4c81-b948-ec3e204d0a51)
