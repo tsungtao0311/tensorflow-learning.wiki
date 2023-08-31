@@ -24,3 +24,8 @@
 如上图，一般情况下我们会采用 sigmoid + MSE 来计算多分类问题，但是这组计算很容易出现梯度离散的情况。如果出现了梯度离散的情况，参数更新很慢甚至原地不动的情况，我们可以尝试采用Softmax + Crossentrophy 的方法来计算。 具体采用何种组合，还是要在实践中积累经验，不能一概而论。
 
 ***
+![image](https://github.com/tsungtao0311/tensorflow-learning/assets/60370988/b8511866-e78f-495f-83ab-2af141370035)
+  
+如上图，如果给的预测结果(即crossentropy的第二个参数logits)是没有经过softmax处理的结果的，我们就需要在参数中给出from_logits= true,  如果我们的预测结果已经做过softmax处理了，那么参数from_logits就要给false才行。  一般情况，我们不提前单独做softmax, 直接把一般结果丢给crossentropy中，并给出参数from_logits=true就可以了。
+
+***
